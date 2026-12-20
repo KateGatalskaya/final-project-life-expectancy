@@ -59,7 +59,7 @@ FEATURES = ["log_gdp", "water", "doctors", "log_health_spending", "urban", "scho
 TARGET = "life_expectancy"
 
 st.title("🌍 What makes people live longer?")
-st.caption("Final project · Introduction to Python and ML · Topic 11 · Team 4: Jakub, TODO, Alesia")
+st.caption("Final project · Introduction to Python and ML · Topic 11 · Team 4: Jakub, Katia, Alesia")
 
 # ---------------------------------------------------------------- 1. the question (1 min)
 st.header("1️⃣ Our question")
@@ -223,7 +223,9 @@ if results_file.exists():
     st.image("results/keras_learning_curve.png")
     better = "beat" if keras_results["keras_score"] < keras_results["sklearn_score"] else "did not beat"
     st.markdown(f"The network **{better}** the linear regression on the same test countries. "
-                "TODO: why? (only ~150 training countries; is the validation line going up = overfitting?)")
+                "We only have 197 countries, which is very little data for a neural network, so it can't learn much more than a simple model.
+                The links between our factors and life expectancy are mostly straight-line (richer countries and cleaner water mean longer lives), and linear regression already captures that.
+                A network has many more parameters, so on so few examples it partly memorizes noise instead of finding new patterns: why? (only ~150 training countries; is the validation line going up = overfitting?)")
 else:
     st.warning("No Keras results yet: run keras_part.ipynb - it saves results/keras_results.json and the learning curve.")
 
@@ -256,8 +258,9 @@ st.markdown("""
   cannot tell us whether doctors or money or water *make* people live longer. The inputs are strongly correlated
   with each other, so the individual coefficients are unstable. With ~200 countries the test set is only ~50
   countries, so the MAE changes with the random split.
-- **What surprised us:** TODO
-- **What the AI got wrong (and how we noticed):** TODO
+- **What surprised us:** Clean drinking water predicted life expectancy almost as well as GDP (r = 0.80 vs 0.84).
+    We expected health spending or the number of doctors to matter more. We were also surprised that a simple linear regression beat the neural network.
+- **What the AI got wrong (and how we noticed):** The AI first read 'Team 4' as Topic 4 (rock, paper, scissors) and almost built the wrong project. It also kept trying to create the GitHub repository itself, which it had no permission to do, so we had to create it ourselves. We had to check its assumptions and not trust it blindly.
 - **With more time we would:** use several years (does life expectancy follow GDP growth?), add more indicators
   (e.g. child mortality, HIV), and try a model per region.
 """)
