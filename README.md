@@ -2,7 +2,7 @@
 
 Final project · Introduction to Python and Machine Learning · **Topic 11** · Team 4
 
-**Team (first names only):** Jakub, TODO, Alesia
+**Team (first names only):** Jakub, Katia, Alesia
 **Website:** https://final-project-life-expectancy-rf46vsh6rqxcwyzsqedtba.streamlit.app
 
 ## Our question
@@ -47,7 +47,7 @@ And can we predict a country's life expectancy from these numbers?
 | Member | Responsible for | Presents |
 |---|---|---|
 | Jakub | downloading the data, joining and cleaning (`tools.py`) | 1. Our question, 2. Our data |
-| TODO | charts, descriptive statistics, ANOVA and correlations | 3. What the data shows |
+| Katia | charts, descriptive statistics, ANOVA and correlations | 3. What the data shows |
 | Alesia | scikit-learn models, Keras notebook, limitations | 4. Our model, 5. Try it yourself, 6. Is our result real? |
 
 ## Files
