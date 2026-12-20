@@ -1,0 +1,9 @@
+{
+  "metric": "MAE (years)",
+  "lower_is_better": true,
+  "keras_score": 3.2944,
+  "sklearn_score": 3.1871,
+  "sklearn_model": "Linear regression",
+  "network": "Dense 32 relu -> Dropout 0.2 -> Dense 16 relu -> Dense 1",
+  "epochs": 300
+}
