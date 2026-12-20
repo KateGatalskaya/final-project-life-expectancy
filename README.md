@@ -2,7 +2,7 @@
 
 Final project · Introduction to Python and Machine Learning · **Topic 11** · Team 4
 
-**Team (first names only):** TODO, TODO, Alesia
+**Team (first names only):** Jakub, TODO, Alesia
 **Website:** https://final-project-life-expectancy-rf46vsh6rqxcwyzsqedtba.streamlit.app
 
 ## Our question
