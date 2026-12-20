@@ -223,9 +223,10 @@ if results_file.exists():
     st.image("results/keras_learning_curve.png")
     better = "beat" if keras_results["keras_score"] < keras_results["sklearn_score"] else "did not beat"
     st.markdown(f"The network **{better}** the linear regression on the same test countries. "
-                "We only have 197 countries, which is very little data for a neural network, so it can't learn much more than a simple model.
-                The links between our factors and life expectancy are mostly straight-line (richer countries and cleaner water mean longer lives), and linear regression already captures that.
-                A network has many more parameters, so on so few examples it partly memorizes noise instead of finding new patterns: why? (only ~150 training countries; is the validation line going up = overfitting?)")
+                "We only have 197 countries, which is very little data for a neural network, so it can't learn much more than a simple model. "
+                "The links between our factors and life expectancy are mostly straight-line (richer countries and cleaner water mean longer lives), "
+                "and linear regression already captures that. "
+                "A network has many more parameters, so on so few examples it partly memorizes noise instead of finding new patterns.")
 else:
     st.warning("No Keras results yet: run keras_part.ipynb - it saves results/keras_results.json and the learning curve.")
 
