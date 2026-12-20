@@ -46,9 +46,9 @@ And can we predict a country's life expectancy from these numbers?
 ## Who does what
 | Member | Responsible for | Presents |
 |---|---|---|
-| TODO | downloading the data, joining and cleaning (`tools.py`) | 1. Our question, 2. Our data |
+| Jakub | downloading the data, joining and cleaning (`tools.py`) | 1. Our question, 2. Our data |
 | TODO | charts, descriptive statistics, ANOVA and correlations | 3. What the data shows |
-| TODO | scikit-learn models, Keras notebook, limitations | 4. Our model, 5. Try it yourself, 6. Is our result real? |
+| Alesia | scikit-learn models, Keras notebook, limitations | 4. Our model, 5. Try it yourself, 6. Is our result real? |
 
 ## Files
 - `app.py`: the website (Streamlit)
