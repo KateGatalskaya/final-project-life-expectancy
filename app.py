@@ -59,7 +59,7 @@ FEATURES = ["log_gdp", "water", "doctors", "log_health_spending", "urban", "scho
 TARGET = "life_expectancy"
 
 st.title("🌍 What makes people live longer?")
-st.caption("Final project · Introduction to Python and ML · Topic 11 · Team 4: TODO, TODO, Alesia")
+st.caption("Final project · Introduction to Python and ML · Topic 11 · Team 4: Jakub, TODO, Alesia")
 
 # ---------------------------------------------------------------- 1. the question (1 min)
 st.header("1️⃣ Our question")
