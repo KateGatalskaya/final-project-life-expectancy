@@ -43,12 +43,14 @@ And can we predict a country's life expectancy from these numbers?
 - **Minimum:** 150 countries after cleaning. We write down how many countries we lose because of missing values.
 - **Files:** the raw downloads go to `data/raw/`; `load_data()` in `tools.py` reads, joins and cleans them.
 
-## Who does what
-| Member | Responsible for | Presents |
-|---|---|---|
-| Jakub | downloading the data, joining and cleaning (`tools.py`) | 1. Our question, 2. Our data |
-| Katia | charts, descriptive statistics, ANOVA and correlations | 3. What the data shows |
-| Alesia | scikit-learn models, Keras notebook, limitations | 4. Our model, 5. Try it yourself, 6. Is our result real? |
+## Who did what
+
+| Member | What they did |
+|---|---|
+| Katya | [set up the repository, wrote load_data() in tools.py and the data cleaning, built most of app.py] |
+| Jakub | [collected the data, trained the model and the baseline, wrote the Keras notebook] |
+| Alesia | [wrote the question and hypothesis, described the data source, wrote section H (limitations, surprises, where the AI was wrong), checked the website and edited the README] |
+| All three | discussed the question, chose the test and the model, prepared the presentation |
 
 ## Files
 - `app.py`: the website (Streamlit)
